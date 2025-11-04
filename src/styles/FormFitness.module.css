@@ -1,0 +1,242 @@
+/* Light module styles */
+.form {
+  background: linear-gradient(180deg, #ffffff, #f8f9fa);
+  border: 1px solid #e9ecef;
+  max-width: 600px;
+  margin: 36px auto;
+  padding: 28px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transform-origin: center;
+}
+
+.form h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 6px;
+  letter-spacing: 0.6px;
+  text-shadow: none;
+}
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.form select {
+  padding: 12px;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #2c3e50;
+  font-size: 1rem;
+  width: 100%;
+  cursor: pointer;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%232c3e50' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+}
+
+.form select:focus {
+  outline: none;
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+}
+
+.form select:hover {
+  border-color: #6c63ff;
+}
+  /* Pago: usar cajas claras para mejorar contraste (solicitado) */
+  .paymentCryptoWrapper {
+    /* contenedor claro y suave para que las cajas internas resalten */
+    background: linear-gradient(180deg, #f6f8fb 0%, #ffffff 100%);
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #e6eef8;
+    box-shadow: 0 8px 30px rgba(31,45,61,0.06);
+    color: #1f2d3d;
+    margin-bottom: 18px;
+  }
+
+  .paymentCryptoWrapper .paymentOptions {
+    background: transparent;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .paymentCryptoWrapper .paymentMethod {
+    /* cajas blancas con borde y sombra definida para destacar sobre el fondo claro del contenedor */
+    background: #ffffff;
+    border: 1px solid rgba(31,45,61,0.08);
+    color: #1f2d3d;
+    min-height: 84px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 16px 20px;
+    gap: 16px;
+    box-shadow: 0 8px 22px rgba(31,45,61,0.08);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 200ms ease, box-shadow 200ms ease, transform 200ms ease, border-color 200ms ease;
+  }
+
+  .paymentCryptoWrapper .paymentMethod span {
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .paymentCryptoWrapper .paymentLogo {
+    height: 36px;
+    filter: none;
+  }
+
+  .paymentCryptoWrapper .paymentMethod:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(31,45,61,0.12);
+  }
+
+  /* Selected state for a payment method */
+  .paymentCryptoWrapper .paymentMethod.selected {
+    background: #ffffff; /* ensure white background when selected */
+    border: 1px solid #6c63ff; /* accent color */
+    color: #16202a;
+    box-shadow: 0 18px 40px rgba(72,52,212,0.12);
+    transform: translateY(-3px);
+  }
+
+  .paymentCryptoWrapper .paymentMethod.selected span {
+    color: #16202a;
+  }
+
+  .paymentCryptoWrapper .walletAddress {
+    background: #ffffff;
+    border: 1px solid #e6eef8;
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  .paymentCryptoWrapper .bankInfo {
+    background: #ffffff;
+    border: 1px solid #e6eef8;
+    padding: 12px;
+    border-radius: 8px;
+  }
+ 
+.secondaryButton {
+  background: #f8f9fa;
+  color: #2c3e50;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.helper {
+  color: #6c757d;
+  font-size: 0.9em;
+  margin-bottom: 6px;
+}
+
+.successContainer {
+  max-width: 820px;
+  margin: 40px auto;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.summaryCard, .populationCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 14px auto;
+  max-width: 700px;
+  text-align: left;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.summaryCard h3, .populationCard h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+/* Progress bar */
+.progressContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px auto 40px auto;
+  max-width: 520px;
+}
+
+.step {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f8f9fa;
+  color: #2c3e50;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.step.active {
+  background: linear-gradient(135deg, #6c63ff, #4834d4);
+  color: #ffffff;
+  box-shadow: 0 8px 25px rgba(108,99,255,0.2);
+}
+
+.line {
+  flex: 1;
+  height: 4px;
+  background: #e9ecef;
+  transition: 0.3s;
+  margin: 0 8px;
+}
+
+.line.active {
+  background: linear-gradient(90deg, #6c63ff, #4834d4);
+}
+
+/* Small spinner */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 3px solid #e9ecef;
+  border-top-color: #6c63ff;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loadingIndicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #6c757d;
+  font-size: 0.9em;
+  margin-top: -8px;
+}
+
+.select:disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
